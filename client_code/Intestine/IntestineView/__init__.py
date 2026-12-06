@@ -26,7 +26,7 @@ class IntestineView(IntestineViewTemplate):
     te = Globals.te or (tb + datetime.timedelta(days=1))
   
     # set up DateFilter
-    self.date_filter.set_period(mode, tb, te)
+    #self.date_filter.set_period(mode, tb, te)
     
     self.main_form = main_form
     self.intestine_form = intestine_form 
@@ -35,6 +35,8 @@ class IntestineView(IntestineViewTemplate):
       "x-period-changed",
       self.date_filter_changed
     )
+    # set up DateFilter  moved 06-12-2026 DD
+    self.date_filter.set_period(mode, tb, te)
     
     self.show_intestine_data(mode, tb, te)
 
